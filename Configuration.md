@@ -1,3 +1,5 @@
+# Config.yml
+
 ```yaml
 #                                         #
 #               JudgeWeapon               #
@@ -84,4 +86,28 @@ explode-fire: false
 explode-block: false
 ```
 
-## Variables explanation
+### Variables explanation
+
+# data.yml
+```yaml
+#                                         #
+#               JudgeWeapon               #
+#                   by                    #
+#                MathiasMC                #
+#  Any ideas for the plugin or need help? #
+#           contact me on spigot          #
+#                                         #
+players: []
+default:
+  material: diamond_sword
+  name: '&cJudge Sword'
+  lore:
+  - '&6Judge: {player}'
+  enchantments:
+    - sharpness:4
+  attributes:
+    - generic_movement_speed:0.05:hand
+  hide-flags:
+  - hide_enchants
+```
+### Variables explanation
