@@ -87,6 +87,7 @@ explode-block: false
 ```
 
 ### Variables explanation
+---
 
 # data.yml
 ```yaml
