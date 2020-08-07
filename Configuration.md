@@ -161,3 +161,47 @@ default:
   - hide_enchants
 ```
 ### Variables explanation
+
+**players** - This serves to store information about the presence of active player effects in case the player is re-logged. Don't touch it.
+
+**default** - Item ID. This name is used in `jw make` and `jw link` commands. When creating a new item, you can use any name.
+
+**material** - Material type.
+
+**name** - Displayed item name.
+
+**lore** - Item lore.
+
+**enchantments** - Item enchantments. Format: `enchant:level`. List:
+```
+bane_of_arthropods
+efficiency
+fire_aspect
+flame
+fortune
+infinity
+knockback
+looting
+mending
+power
+punch
+sharpness
+silk_touch
+smite
+sweeping
+unbreaking
+vanishing_curse
+```
+**attributes** - Item attributes. Format: attribute:value:slot. List:
+```
+generic_armor
+generic_armor_toughness
+generic_attack_damage
+generic_attack_knockback
+generic_attack_speed
+generic_knockback_resistance
+generic_luck
+generic_max_health
+generic_movement_speed
+```
+**hide-flags** - Hide enchants or/and attributes. Possible values `hide_enchants`, `hide_attributes`.
