@@ -128,7 +128,14 @@ explode-block: false
 
 **particle-y-offset** - Y-Offset of visual bleeding effect.
 
-Should explosion occur when a non-owner attempts to use a judge's weapon?
+**explode** - Should explosion occur when a non-owner attempts to use a judge's weapon?
+
+**explode-power** - Explosion power.
+
+**explode-fire** - Should the explosion create fire?
+
+**explode-block** - Should the explosion destroy blocks?
+
 ---
 
 # data.yml
