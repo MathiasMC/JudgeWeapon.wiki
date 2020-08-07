@@ -87,6 +87,48 @@ explode-block: false
 ```
 
 ### Variables explanation
+
+**timer** - Time in ticks. Defines how often a player will take damage while bleeding. It also defines how often commands under `commands` section will be executed.
+
+**damage** - Should a player take damage while bleeding? Recommended value - `true`.
+
+**damage-amount** - Damage amount.
+
+**remove** - Should a judge's weapon be destroyed when a non-owner attempts to use it?
+
+**time** - Time in seconds. Defines how often commands under `time-commands` section will be executed.
+
+**time-commands** - Commands to be executed every `time` seconds during bleeding.
+
+**commands** - Commands to be executed every `timer` ticks during bleeding.
+
+**run-commands** - Commands to be executed when a non-owner attempts to use a judge's weapon.
+
+**death-commands** - Commands to be executed when a player dies from blood loss.
+
+**death-owner** - Commands to be executed when a judge loses his weapon due to death.
+
+**pickup-owner** - Commands to be executed when a judge picks up his previously lost weapon.
+
+**drop-owner** - Commands to be executed when a judge drops his weapon.
+
+**drop-other** - Commands to be executed when a non-owner drops a judge's weapon.
+
+**pickup-other** - Commands to be executed when a non-owner picks up a weapon lost by a judge
+
+**knockback** - ON/OFF knockback when non-owner tries to use a judge's weapon.
+
+**knockback-power** - Defines power and direction of the knockback. Positive numbers - forward. Negative numbers - backward.
+
+**particle** - ON/OFF visual bleeding effect.
+
+**particle-material** - Particle type.
+
+**particle-amount** - Particles amount.
+
+**particle-y-offset** - Y-Offset of visual bleeding effect.
+
+Should explosion occur when a non-owner attempts to use a judge's weapon?
 ---
 
 # data.yml
