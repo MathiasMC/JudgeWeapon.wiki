@@ -210,7 +210,7 @@ sweeping
 unbreaking
 vanishing_curse
 ```
-**attributes** - Item attributes. Format: attribute:value:slot. List:
+**attributes** - Item attributes. Format: `attribute:value:slot`. List:
 ```
 generic_armor
 generic_armor_toughness
